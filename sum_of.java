@@ -1,9 +1,9 @@
 class main
 {
 	public static void main(String []args)
-	{ int a=10;
-	  int b=20;
-	  int c=a+b;
-	  System.out.print("sum of two number is"+c);
+	{ int n1=10;
+	  int n2=20;
+	  int n3=a+b;
+	  System.out.print("sum of two number is"+n3);
 	}
 }
